@@ -1,0 +1,87 @@
+.container {
+  padding: 24rpx;
+}
+
+.header {
+  margin-bottom: 24rpx;
+}
+
+.title {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.subtitle {
+  font-size: 24rpx;
+  color: #888;
+  margin-top: 8rpx;
+}
+
+.user-list {
+  margin-top: 16rpx;
+}
+
+.user-item {
+  padding: 20rpx;
+  margin-bottom: 20rpx;
+  border-radius: 16rpx;
+  background-color: #f7f7f7;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12rpx;
+}
+
+.label {
+  width: 160rpx;
+  font-size: 26rpx;
+  color: #333;
+}
+
+.input {
+  flex: 1;
+  padding: 12rpx 16rpx;
+  border-radius: 8rpx;
+  border: 1px solid #ddd;
+  font-size: 26rpx;
+}
+
+.image-row .label {
+  width: auto;
+  margin-right: 24rpx;
+}
+
+.btn-choose {
+  font-size: 24rpx;
+}
+
+.preview {
+  width: 100%;
+  height: 320rpx;
+  border-radius: 12rpx;
+  margin-top: 12rpx;
+  background-color: #eaeaea;
+}
+
+.btn-delete {
+  margin-top: 12rpx;
+}
+
+.actions {
+  margin-top: 24rpx;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-add {
+  flex: 1;
+  margin-right: 16rpx;
+}
+
+.btn-submit {
+  flex: 1;
+  margin-left: 16rpx;
+}
+

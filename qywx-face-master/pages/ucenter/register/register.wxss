@@ -1,0 +1,4 @@
+/* pages/ucenter/register/register.wxss */
+.camera{
+  visibility: hidden;
+}

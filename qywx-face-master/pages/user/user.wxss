@@ -1,0 +1,102 @@
+.page {
+  padding: 24rpx;
+}
+
+.section {
+  margin-bottom: 32rpx;
+}
+
+.section-header {
+  margin-bottom: 16rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.section-subtitle {
+  font-size: 24rpx;
+  color: #888;
+  margin-top: 8rpx;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16rpx;
+}
+
+.label {
+  width: 160rpx;
+  font-size: 26rpx;
+  color: #333;
+}
+
+.input {
+  flex: 1;
+  padding: 12rpx 16rpx;
+  border-radius: 8rpx;
+  border: 1px solid #ddd;
+  font-size: 26rpx;
+}
+
+.camera-wrapper {
+  margin: 16rpx 0;
+}
+
+.result {
+  margin-top: 12rpx;
+  color: #555;
+  font-size: 26rpx;
+}
+
+.divider {
+  height: 1px;
+  background-color: #eee;
+  margin: 16rpx 0 24rpx;
+}
+
+.user-list {
+  margin-top: 8rpx;
+}
+
+.user-item {
+  padding: 20rpx;
+  margin-bottom: 20rpx;
+  border-radius: 16rpx;
+  background-color: #f7f7f7;
+}
+
+.btn-choose {
+  font-size: 24rpx;
+}
+
+.preview {
+  width: 100%;
+  height: 320rpx;
+  border-radius: 12rpx;
+  margin-top: 12rpx;
+  background-color: #eaeaea;
+}
+
+.btn-delete {
+  margin-top: 12rpx;
+}
+
+.actions {
+  margin-top: 16rpx;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-add {
+  flex: 1;
+  margin-right: 16rpx;
+}
+
+.btn-submit {
+  flex: 1;
+  margin-left: 16rpx;
+}
+

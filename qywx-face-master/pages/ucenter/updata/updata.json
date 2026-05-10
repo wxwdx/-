@@ -1,0 +1,5 @@
+{
+  "usingComponents": {
+    "mp-dialog":"/static/weui/dialog/dialog"
+  }
+}

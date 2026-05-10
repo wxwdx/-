@@ -1,0 +1,100 @@
+<view class="page">
+  <view class="top-actions">
+    <button type="default" size="mini" bindtap="goToFace">
+      进入门禁识别界面
+    </button>
+  </view>
+  <!-- 单个用户注册 -->
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">单个用户注册</text>
+      <text class="section-subtitle">输入姓名，拍照并注册人脸</text>
+    </view>
+
+    <view class="form-row">
+      <text class="label">姓名</text>
+      <input class="input"
+             placeholder="请输入用户姓名"
+             value="{{singleName}}"
+             bindinput="onSingleNameInput" />
+    </view>
+
+    <view class="camera-wrapper">
+      <camera style="width: 100%; height: 300px;"
+              device-position="front"
+              flash="off"
+              binderror="onCameraError"></camera>
+    </view>
+
+    <button type="primary"
+            loading="{{singleRegistering}}"
+            disabled="{{singleRegistering}}"
+            bindtap="onSingleRegister">
+      {{ singleRegistering ? '注册中...' : '拍照并注册' }}
+    </button>
+
+    <view class="result" wx:if="{{singleResult}}">
+      <text>{{singleResult}}</text>
+    </view>
+  </view>
+
+  <!-- 分割线 -->
+  <view class="divider"></view>
+
+  <!-- 批量导入 -->
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">批量导入用户</text>
+      <text class="section-subtitle">按姓名、人脸照片一一对应导入，可同时选择多张照片</text>
+    </view>
+
+    <view class="user-list">
+      <view class="user-item" wx:for="{{users}}" wx:key="index">
+        <view class="form-row">
+          <text class="label">姓名 {{index + 1}}</text>
+          <input class="input"
+                 placeholder="请输入用户姓名"
+                 data-index="{{index}}"
+                 bindinput="onBatchNameInput"
+                 value="{{item.name}}" />
+        </view>
+
+        <view class="form-row">
+          <text class="label">人脸照片</text>
+          <button class="btn-choose"
+                  type="default"
+                  size="mini"
+                  data-index="{{index}}"
+                  bindtap="onChooseImage">
+            {{ item.imagePath ? '重新选择照片' : '选择照片' }}
+          </button>
+        </view>
+
+        <image wx:if="{{item.imagePath}}"
+               class="preview"
+               src="{{item.imagePath}}"
+               mode="aspectFill" />
+
+        <button wx:if="{{users.length > 1}}"
+                class="btn-delete"
+                type="warn"
+                size="mini"
+                data-index="{{index}}"
+                bindtap="onRemoveUser">
+          删除该条
+        </button>
+      </view>
+    </view>
+
+    <view class="actions">
+      <button class="btn-add" type="default" bindtap="onAddUser">添加一行</button>
+      <button class="btn-submit"
+              type="primary"
+              loading="{{uploading}}"
+              disabled="{{uploading}}"
+              bindtap="onSubmitBatch">
+        {{ uploading ? '上传中...' : '批量上传' }}
+      </button>
+    </view>
+  </view>
+</view>

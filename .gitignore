@@ -1,0 +1,10 @@
+# 微信小程序自动忽略 
+node_modules/ 
+.env 
+.DS_Store 
+*.log 
+dist/ 
+build/ 
+.idea/ 
+.vscode/ 
+*.local 

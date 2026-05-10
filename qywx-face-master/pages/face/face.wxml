@@ -1,0 +1,39 @@
+<!--pages/face/face.wxml-->
+<view class="page">
+  <view class="section">
+    <view class="section-header">
+      <text class="section-title">人脸识别</text>
+      <text class="section-subtitle">对准摄像头，可单次识别或连续识别</text>
+    </view>
+
+    <view class="camera">
+      <camera style="width: 100%; height: 300px;"
+              device-position="front"
+              flash="off"
+              binderror="error"></camera>
+    </view>
+
+    <view class="btn-group">
+      <button type="primary"
+              disabled="{{recognizing}}"
+              loading="{{recognizing && !loopRunning}}"
+              bindtap="onRecognizeOnce">
+        {{ recognizing && !loopRunning ? '识别中...' : '单次识别' }}
+      </button>
+
+      <button type="default"
+              bindtap="onToggleLoop">
+        {{ loopRunning ? '停止连续识别' : '开始连续识别' }}
+      </button>
+    </view>
+
+    <view class="result" wx:if="{{resultMsg}}">
+      <text>{{resultMsg}}</text>
+    </view>
+
+    <view class="preview" wx:if="{{src}}">
+      <text class="preview-title">预览</text>
+      <image mode="widthFix" src="{{src}}"></image>
+    </view>
+  </view>
+</view>
